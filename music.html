@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đoán tên bài hát 🎶</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎧 Đoán tên bài hát 🎵</h1>
+    <div id="score">Điểm: 0</div>
+    <audio id="player" controls></audio>
+
+    <div class="button-container" id="options"></div>
+    <button class="btn" id="nextBtn" onclick="nextSong()">Bài tiếp theo ➡️</button>
+    <p id="result"></p>
+    <button class="btn" id="restartBtn" style="display:none" onclick="restartGame()">🔁 Chơi lại</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
